@@ -118,4 +118,4 @@ omarchy plugin validate .
 
 ## License
 
-MIT © Tiny Workshop Design
+MITNC-1.0 © Tiny Workshop Design
